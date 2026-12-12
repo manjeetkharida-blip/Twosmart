@@ -1,0 +1,17 @@
+{
+  "name": "mc-grand-castle-bot",
+  "version": "3.0.0",
+  "description": "Ultra-intelligent autonomous Minecraft bot with persistent spatial memory, 4-tier cave escape, spiral village finder, 41x41 plain terraforming, 37x37 Grand Castle builder with 4 watch towers, Royal Bedroom, 100 single-item chest vault, and JIT material gathering",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.1.10"
+  }
+}
